@@ -1,6 +1,6 @@
 const questionBank = window.__QUESTION_BANK__ || { subjects: {}, allQuestions: [] };
 
-const STORAGE_KEY = "g3-midterm-drill-lab-v1";
+const STORAGE_KEY = "g3-final-drill-lab-v1"; // the 期中 copy under midterm/ keeps "g3-midterm-drill-lab-v1"
 const THEME_STORAGE_KEY = "g3-drill-theme";
 // Color schemes: an accent for light/sepia pages and a brighter one for dark pages (styles.css derives the rest).
 const PALETTES = [
@@ -20,7 +20,6 @@ const MODES = [
 ];
 // Recitation audio, shown at the top of 背答案 for its subject.
 const RECITATION_AUDIO = {
-  语文: [{ title: "期中背诵音频", src: "media/yuwen-midterm-recitation.mp3", duration: "1:13" }],
 };
 const AUDIO_RATES = [0.75, 1, 1.25, 1.5];
 const SCOPE_LABELS = { all: "全部题", choice: "仅选择题", subjective: "仅主观题", wrong: "只刷错题", due: "今日待复习" };
@@ -30,7 +29,7 @@ const ORDER_LABELS = { random: "随机", sprint: "冲刺", "wrong-priority": "�
 const LOOP_PASS_RIGHTS = 2;
 
 const STAGE_LABELS = { mastered: "已背牢", scheduled: "复习中", due: "待复习", new: "未做" };
-const ANALYSIS_VERSION = "20261115d";
+const ANALYSIS_VERSION = "20261218a";
 const analysisBundles = {};
 let mathQueue = Promise.resolve();
 // Which slice of the wrong book the 进度 page lists: all, due, or a tier key.

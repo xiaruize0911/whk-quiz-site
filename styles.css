@@ -3914,3 +3914,17 @@ mjx-container[jax="CHTML"][display="true"] {
 .loop-done p {
   margin: 0;
 }
+
+/* Link between the 期末 site and the archived 期中 copy */
+.version-link {
+  display: inline-block;
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: 0.8rem;
+  text-decoration: none;
+}
+
+.version-link:hover {
+  color: var(--accent, inherit);
+  text-decoration: underline;
+}

@@ -6,7 +6,7 @@
     <meta name="color-scheme" content="light dark" />
     <meta name="theme-color" content="#f3f4f7" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#0f1117" media="(prefers-color-scheme: dark)" />
-    <title>高三期中刷题本</title>
+    <title>高三期末刷题本</title>
     <link rel="icon" href="./icons/icon.svg" type="image/svg+xml" />
     <link rel="icon" href="./favicon.ico" sizes="48x48" />
     <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
@@ -19,7 +19,7 @@
         if (theme.mode) document.documentElement.dataset.mode = theme.mode;
       } catch (error) {}
     </script>
-    <link rel="stylesheet" href="./styles.css?v=20261116d" />
+    <link rel="stylesheet" href="./styles.css?v=20261218a" />
     <script>
       window.MathJax = {
         loader: { load: ["[tex]/mathtools"] },
@@ -54,7 +54,7 @@
   </head>
   <body>
     <header class="mobile-bar">
-      <strong class="mobile-brand">高三期中刷题本</strong>
+      <strong class="mobile-brand">高三期末刷题本</strong>
       <select id="mobile-subject-select" class="mobile-subject-select" aria-label="切换学科"></select>
       <button id="sidebar-open-btn" class="ghost-btn mobile-menu-btn" aria-controls="sidebar" aria-expanded="false">筛选</button>
     </header>
@@ -63,8 +63,9 @@
       <aside id="sidebar" class="sidebar">
         <button id="sidebar-close-btn" class="sidebar-close-btn" aria-label="关闭菜单">×</button>
         <div class="brand">
-          <p class="eyebrow">G3 Midterm Drill</p>
-          <h1>高三期中刷题本</h1>
+          <p class="eyebrow">G3 Final Drill</p>
+          <h1>高三期末刷题本</h1>
+          <a class="version-link" href="./midterm/">期中版题库（存档）→</a>
         </div>
 
         <section class="sidebar-section">
@@ -297,7 +298,7 @@
       <img id="image-zoom-img" alt="" />
     </div>
 
-    <script src="./data/questions.js?v=20261116a"></script>
-    <script src="./app.js?v=20261116d"></script>
+    <script src="./data/questions.js?v=20261218a"></script>
+    <script src="./app.js?v=20261218a"></script>
   </body>
 </html>
