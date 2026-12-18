@@ -2,22 +2,22 @@
 // Every file the site needs is saved under the exact URL the page asks for (app.js?v=…), so a
 // saved page only ever pairs with its own scripts and data. A new deploy gets a new VERSION;
 // files whose content did not change are copied from the old cache instead of downloaded again.
-const VERSION = "8560ad73758b";
+const VERSION = "9804118e9bb2";
 const CACHE = `whk-quiz-${VERSION}`;
 const PRECACHE = [
-  ["index.html", "7f3f21d5766a", 16252],
-  ["./", "7f3f21d5766a", 16252],
-  ["app.js?v=20261218a", "853ff4a7a458", 163245],
+  ["index.html", "da8e42144411", 16252],
+  ["./", "da8e42144411", 16252],
+  ["app.js?v=20261218b", "75d674c91169", 163245],
   ["styles.css?v=20261218a", "18dc60284ba5", 72449],
   ["manifest.webmanifest", "38df99f57bf7", 668],
   ["favicon.ico", "6f68a67725b1", 5190],
-  ["data/questions.js?v=20261218a", "4a99ef9e03e0", 1929736],
-  ["data/analysis/biology.json?v=20261218a", "44136fa355b3", 2],
-  ["data/analysis/chemistry.json?v=20261218a", "44136fa355b3", 2],
-  ["data/analysis/chinese.json?v=20261218a", "44136fa355b3", 2],
-  ["data/analysis/english.json?v=20261218a", "44136fa355b3", 2],
-  ["data/analysis/math.json?v=20261218a", "44136fa355b3", 2],
-  ["data/analysis/physics.json?v=20261218a", "44136fa355b3", 2],
+  ["data/questions.js?v=20261218b", "760eac910aa1", 1929736],
+  ["data/analysis/biology.json?v=20261218b", "990fe50dfe09", 615326],
+  ["data/analysis/chemistry.json?v=20261218b", "3a76aab6e8d9", 332531],
+  ["data/analysis/chinese.json?v=20261218b", "0eda41f9f917", 173844],
+  ["data/analysis/english.json?v=20261218b", "26ef46261662", 436632],
+  ["data/analysis/math.json?v=20261218b", "0ad12217facc", 312192],
+  ["data/analysis/physics.json?v=20261218b", "119c9e7696a5", 277555],
   ["data/assets/biology/image001.png", "a6ef3e8bf5de", 9254],
   ["data/assets/biology/image002.png", "c760d80ee66e", 2930],
   ["data/assets/biology/image003.png", "665d8dfa51d2", 1935],
@@ -354,7 +354,7 @@ const PRECACHE = [
   ["data/assets/physics/image175.png", "94a1d3cb4c1a", 4784],
   ["data/assets/physics/image176.png", "2cde7e9af1af", 3406],
   ["data/assets/physics/image177.png", "11ee4aae5924", 6599],
-  ["data/assets/physics/image178.gif", "93f008a35f42", 24590],
+  ["data/assets/physics/image178.png", "85b138ed5794", 16988],
   ["data/assets/physics/image179.png", "69765257f55c", 2358],
   ["data/assets/physics/image180.png", "b46deefbfe35", 2559],
   ["data/assets/physics/image181.png", "4cf9d4c141a1", 1734],

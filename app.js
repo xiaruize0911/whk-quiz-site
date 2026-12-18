@@ -29,7 +29,7 @@ const ORDER_LABELS = { random: "随机", sprint: "冲刺", "wrong-priority": "�
 const LOOP_PASS_RIGHTS = 2;
 
 const STAGE_LABELS = { mastered: "已背牢", scheduled: "复习中", due: "待复习", new: "未做" };
-const ANALYSIS_VERSION = "20261218a";
+const ANALYSIS_VERSION = "20261218b";
 const analysisBundles = {};
 let mathQueue = Promise.resolve();
 // Which slice of the wrong book the 进度 page lists: all, due, or a tier key.
